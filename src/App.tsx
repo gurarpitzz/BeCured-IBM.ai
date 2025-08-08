@@ -58,7 +58,7 @@ function App() {
                     <Bot className="w-6 h-6 text-blue-600" />
                   </div>
                   <h3 className="text-lg font-semibold text-gray-900 mb-2">AI Health Assistant</h3>
-                  <p className="text-gray-600 text-sm">Get instant medical advice and health information from our intelligent AI assistant</p>
+                  <p className="text-gray-600 text-sm">Get instant medical advices and health information from our intelligent AI assistant</p>
                 </div>
                 
                 <div className="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-300">
@@ -120,7 +120,7 @@ function App() {
               <span className="text-gray-600 font-medium">Built By T.H.M</span>
             </div>
             <p className="text-gray-500 text-sm">
-              Empowering healthcare through artificial intelligence and innovative technology solutions.
+              Empowering healthcare through artificial intelligence and innovative tech solutions.
             </p>
           </div>
         </div>
